@@ -141,7 +141,17 @@ Evaluation metrics include:
 - Extraction accuracy
 - Average score difference between two runs
 
-## 11. Fairness Note
+## 11. Limitations
+
+- LLM-generated scores may not always be accurate.
+- Resume formatting can affect text extraction.
+- Scanned PDFs require OCR, which is not implemented.
+- The model may misunderstand skills or experience.
+- Results depend on prompt quality and model capability.
+- Token counting with Tiktoken is an approximation for the Ollama model.
+- Local processing speed depends on available hardware.
+
+## 12. Fairness Note
 
 The application evaluates job-related skills and qualifications rather than personal characteristics.
 
@@ -152,6 +162,6 @@ Human review is required before using the results in recruitment.
 The model can make mistakes, and candidates should have an opportunity for fair human evaluation.
 
 
-## 12. Conclusion
+## 13. Conclusion
 
 This project demonstrates how to build an AI-powered resume analysis API using FastAPI, Pydantic and Ollama, with structured extraction, error handling, automated testing and evaluation.
