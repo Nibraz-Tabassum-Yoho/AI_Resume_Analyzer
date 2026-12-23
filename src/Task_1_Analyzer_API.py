@@ -882,7 +882,7 @@ async def analyze_batch(
 
     request: Request,
 
-    files: List[UploadFile] = File(...),
+    files: List[UploadFile] = Form(...),
 
     job_description: str = Form(...)
 
