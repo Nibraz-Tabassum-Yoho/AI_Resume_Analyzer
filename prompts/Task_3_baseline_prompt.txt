@@ -1,0 +1,9 @@
+Analyze the resume against the job description.
+
+Extract candidate name, skills, experience and education.
+
+Compare the skills with job requirements.
+
+Give a score between 0 and 100.
+
+Return the result in JSON format.

@@ -1,0 +1,17 @@
+candidate,run,expected_skills,predicted_skills,score,prompt_tokens,completion_tokens
+John Smith,1,"python, sql, fastapi","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374
+John Smith,2,"python, sql, fastapi","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374
+Sarah Johnson,1,"python, excel, sql, power bi","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374
+Sarah Johnson,2,"python, excel, sql, power bi","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374
+David Brown,1,"html, css, javascript, react","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374
+David Brown,2,"html, css, javascript, react","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374
+Emily Davis,1,"python, tensorflow, pandas, numpy","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374
+Emily Davis,2,"python, tensorflow, pandas, numpy","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374
+Michael Wilson,1,"java, spring boot, sql, docker","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374
+Michael Wilson,2,"java, spring boot, sql, docker","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374
+Olivia Taylor,1,"aws, docker, kubernetes, linux","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374
+Olivia Taylor,2,"aws, docker, kubernetes, linux","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374
+James Anderson,1,"sql, postgresql, mysql, python","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374
+James Anderson,2,"sql, postgresql, mysql, python","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374
+Sophia Martin,1,"python, nlp, transformers, bert","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374
+Sophia Martin,2,"python, nlp, transformers, bert","Python, Data Analysis, Machine Learning, SQL, Java, Cloud Computing",75,74,374

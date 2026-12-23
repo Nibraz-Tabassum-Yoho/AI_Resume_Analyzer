@@ -1,0 +1,17 @@
+candidate,run,expected_skills,predicted_skills,score,prompt_tokens,completion_tokens
+John Smith,1,"python, sql, fastapi","Python, SQL, Machine Learning",85,311,117
+John Smith,2,"python, sql, fastapi","Python, SQL, Machine Learning",85,311,117
+Sarah Johnson,1,"python, excel, sql, power bi","Python, SQL, Machine Learning",85,311,120
+Sarah Johnson,2,"python, excel, sql, power bi","Python, SQL, Data Analysis",85,311,124
+David Brown,1,"html, css, javascript, react","Python, SQL, Machine Learning",85,312,123
+David Brown,2,"html, css, javascript, react","Python, SQL, Machine Learning",85,312,123
+Emily Davis,1,"python, tensorflow, pandas, numpy","Python, Machine Learning",85,314,119
+Emily Davis,2,"python, tensorflow, pandas, numpy","Python, Machine Learning",85,314,119
+Michael Wilson,1,"java, spring boot, sql, docker","Java, SQL, Machine Learning",85,310,118
+Michael Wilson,2,"java, spring boot, sql, docker","Java, SQL, Machine Learning",85,310,118
+Olivia Taylor,1,"aws, docker, kubernetes, linux","AWS, Docker, Linux",85,308,128
+Olivia Taylor,2,"aws, docker, kubernetes, linux","AWS, Docker, Linux",85,308,130
+James Anderson,1,"sql, postgresql, mysql, python","Python, SQL, Machine Learning",85,309,117
+James Anderson,2,"sql, postgresql, mysql, python","Python, SQL, Machine Learning",85,309,117
+Sophia Martin,1,"python, nlp, transformers, bert","Python, NLP",85,316,123
+Sophia Martin,2,"python, nlp, transformers, bert","Python, NLP",85,316,123

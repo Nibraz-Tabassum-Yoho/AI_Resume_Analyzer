@@ -498,8 +498,6 @@ class RequestIDMiddleware(BaseHTTPMiddleware):
 app.add_middleware(
     RequestIDMiddleware
 )
-
-
 # =====================================================
 # ROOT ENDPOINT - OPEN SWAGGER
 # =====================================================

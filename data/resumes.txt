@@ -1,0 +1,130 @@
+GOLDEN_RESUMES = [
+    {
+        "candidate_name": "John Smith",
+        "resume": """
+        John Smith.
+        Python developer with 3 years experience.
+        Skills: Python, SQL, FastAPI.
+        Education: BSc Computer Science.
+        """,
+        "job_description": """
+        Python developer.
+        Required skills: Python, SQL, FastAPI, Docker.
+        """,
+        "expected_skills": [
+            "python", "sql", "fastapi"
+        ]
+    },
+    {
+        "candidate_name": "Sarah Johnson",
+        "resume": """
+        Sarah Johnson.
+        Data analyst with 2 years experience.
+        Skills: Python, Excel, SQL, Power BI.
+        Education: MSc Data Analytics.
+        """,
+        "job_description": """
+        Data analyst.
+        Required skills: Python, SQL, Power BI.
+        """,
+        "expected_skills": [
+            "python", "excel", "sql", "power bi"
+        ]
+    },
+    {
+        "candidate_name": "David Brown",
+        "resume": """
+        David Brown.
+        Frontend developer with 4 years experience.
+        Skills: HTML, CSS, JavaScript, React.
+        Education: BSc IT.
+        """,
+        "job_description": """
+        Frontend developer.
+        Required skills: HTML, CSS, JavaScript, React.
+        """,
+        "expected_skills": [
+            "html", "css", "javascript", "react"
+        ]
+    },
+    {
+        "candidate_name": "Emily Davis",
+        "resume": """
+        Emily Davis.
+        Machine learning engineer with 3 years experience.
+        Skills: Python, TensorFlow, Pandas, NumPy.
+        Education: MSc Computer Science.
+        """,
+        "job_description": """
+        ML engineer.
+        Required skills: Python, TensorFlow, PyTorch.
+        """,
+        "expected_skills": [
+            "python", "tensorflow", "pandas", "numpy"
+        ]
+    },
+    {
+        "candidate_name": "Michael Wilson",
+        "resume": """
+        Michael Wilson.
+        Backend developer with 5 years experience.
+        Skills: Java, Spring Boot, SQL, Docker.
+        Education: BTech Computer Science.
+        """,
+        "job_description": """
+        Backend developer.
+        Required skills: Java, SQL, Docker.
+        """,
+        "expected_skills": [
+            "java", "spring boot", "sql", "docker"
+        ]
+    },
+    {
+        "candidate_name": "Olivia Taylor",
+        "resume": """
+        Olivia Taylor.
+        Cloud engineer with 4 years experience.
+        Skills: AWS, Docker, Kubernetes, Linux.
+        Education: BSc IT.
+        """,
+        "job_description": """
+        Cloud engineer.
+        Required skills: AWS, Docker, Kubernetes.
+        """,
+        "expected_skills": [
+            "aws", "docker", "kubernetes", "linux"
+        ]
+    },
+    {
+        "candidate_name": "James Anderson",
+        "resume": """
+        James Anderson.
+        Database developer with 3 years experience.
+        Skills: SQL, PostgreSQL, MySQL, Python.
+        Education: BSc Computer Science.
+        """,
+        "job_description": """
+        Database developer.
+        Required skills: SQL, PostgreSQL, MySQL.
+        """,
+        "expected_skills": [
+            "sql", "postgresql", "mysql", "python"
+        ]
+    },
+    {
+        "candidate_name": "Sophia Martin",
+        "resume": """
+        Sophia Martin.
+        NLP engineer with 2 years experience.
+        Skills: Python, NLP, Transformers, BERT.
+        Education: MSc AI.
+        """,
+        "job_description": """
+        NLP engineer.
+        Required skills: Python, NLP, Transformers, BERT.
+        """,
+        "expected_skills": [
+            "python", "nlp", "transformers", "bert"
+        ]
+    }
+]

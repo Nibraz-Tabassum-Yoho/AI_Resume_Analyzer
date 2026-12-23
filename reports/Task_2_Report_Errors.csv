@@ -1,0 +1,6 @@
+Failure Case,Status Code,Message
+Wrong file type,415,Only PDF and TXT files are allowed.
+File exceeds 5 MB,413,uploaded file exceeds 5 MB limit.
+Empty Job description,400,Job description cannot be empty.
+Resume exceeds token limit,413,Resume exceeds the token limit of 6000.
+Ollama unavailable,503,Local Ollama service is unavailable or timed out. Please try again.
