@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+ollama
+pydantic
+python-dotenv
+python-multipart
+pymupdf
+tiktoken
+pytest
+httpx
+pytest-cov
