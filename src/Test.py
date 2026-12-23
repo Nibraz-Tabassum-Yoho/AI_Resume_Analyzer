@@ -410,7 +410,7 @@ def run_evaluation():
         else 0
     )
     output_file = (
-        REPORT_DIR / "improved_results.csv"
+        REPORT_DIR / "golden_set_results.csv"
     )
     with open(
         output_file,
